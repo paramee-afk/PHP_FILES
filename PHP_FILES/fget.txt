@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+
+<?php
+// read single line = fgets*
+// if do with while it gonna loop til its ends example while(!feof($myfile)){ any }
+$myfile = fopen("webdictionary.txt", "r") or die("Unable to open file!");
+while(!feof($myfile)) {
+  echo fgets($myfile) . "<br>";
+}
+?>
+
+</body>
+</html>
